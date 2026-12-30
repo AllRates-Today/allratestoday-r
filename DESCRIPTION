@@ -1,0 +1,18 @@
+Package: allratestoday
+Title: Client for the 'AllRatesToday' Exchange Rate API
+Version: 0.1.0
+Authors@R: person("AllRatesToday", email = "admin@allratestoday.com",
+    role = c("aut", "cre", "cph"))
+Description: Read official exchange rates from central banks, tax offices and
+    customs authorities, and mid-market currency rates, through the
+    'AllRatesToday' API <https://allratestoday.com>. Rate tables and time series
+    are returned as data frames with the date the issuing institution gave to
+    each rate, so results can be cited and reproduced.
+License: MIT + file LICENSE
+URL: https://allratestoday.com, https://github.com/AllRates-Today/allratestoday-r
+BugReports: https://github.com/AllRates-Today/allratestoday-r/issues
+Encoding: UTF-8
+Depends: R (>= 3.6)
+Imports: jsonlite, utils
+Suggests: testthat (>= 3.0.0)
+Config/testthat/edition: 3
