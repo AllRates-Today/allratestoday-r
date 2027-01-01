@@ -43,3 +43,5 @@ The [list of institutions](https://allratestoday.com/central-bank-rates-api/inst
 ## Licence
 
 MIT
+
+<sub>AllRatesToday is a trading name of ALLRATESTODAY LIMITED, registered in England and Wales, company number 17660007.</sub>
